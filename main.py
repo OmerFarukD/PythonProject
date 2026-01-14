@@ -69,4 +69,6 @@ print(cities[-2])
 # Listeyi terse çevirmek için kullanılır.
 print(cities[::-1])
 
+print(len(cities))
+
 
